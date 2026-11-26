@@ -1190,6 +1190,40 @@
       ]
     },
     {
+      "id": "nyc-taxi-mlops",
+      "title": "NYC Taxi MLOps platform — trip-time prediction",
+      "org": "Independent project",
+      "year": "2026",
+      "tags": [
+        "ai",
+        "data"
+      ],
+      "summary": "End-to-end lakehouse + MLOps platform: Databricks Lakeflow and dbt medallion layers, Airflow 3, DVC and content-addressed data snapshots, LightGBM tuned with Optuna (test RMSE 4.29 min vs 11.06 baseline, R² 0.85 on 3.3M trips), MLflow registry with a slice-aware promotion gate, FastAPI serving the @champion with hot reload, PSI drift monitoring, signed images via GitHub Actions CD, scale-to-zero self-hosting, ADRs and a model card.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/shadmanArko/nyc-taxi-lakehouse-mlops"
+        }
+      ]
+    },
+    {
+      "id": "med-rag",
+      "title": "MedRAG — evaluated RAG over clinical guidelines (in progress)",
+      "org": "Independent project",
+      "year": "2026",
+      "tags": [
+        "ai",
+        "health"
+      ],
+      "summary": "Reusable RAG toolkit with a shared core and per-project ingestion, first applied to WHO clinical guidelines: LlamaIndex, Qdrant, FastEmbed embeddings, Claude, FastAPI + Streamlit, Docker. Built eval-first with a golden dataset and LLM-as-judge metrics (DeepEval). Still in development.",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/shadmanArko/med_rag"
+        }
+      ]
+    },
+    {
       "id": "home-credit",
       "title": "Home Credit default risk",
       "org": "neue fische",
@@ -1843,7 +1877,11 @@
       "Amazon SageMaker",
       "MLflow",
       "Langfuse",
-      "LangSmith"
+      "LangSmith",
+      "LightGBM",
+      "Optuna",
+      "Qdrant",
+      "DeepEval"
     ],
     "Data": [
       "pandas",
@@ -1860,7 +1898,8 @@
       "Metabase",
       "Databricks",
       "Delta Lake",
-      "Apache Airflow"
+      "Apache Airflow",
+      "DVC"
     ],
     "Backend & web": [
       "FastAPI",
